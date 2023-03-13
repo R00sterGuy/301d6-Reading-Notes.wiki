@@ -1,7 +1,7 @@
 Alexander Echols
 11 Mar 2023
 
-Layers of the OSI Model:
+# Layers of the OSI Model:
 
 This topic matters because the OSI Model is used to help visualize and understand exactly what is happening when we interact with a network in any way. Another model we use is the TCP/IP.
 
