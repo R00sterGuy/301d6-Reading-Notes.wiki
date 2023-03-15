@@ -16,6 +16,8 @@ A port scanner is a program used to check network ports to see if they are open,
 * HTTP-80- responsible for communications to web servers from web browsers.
 * HTTPS-443- responsible for communications to web servers that are secure.
 
+**used Wikipedia as research and checked my understanding with ChatGPT.
+
 # Things I wanna know more!!!
 Nmap - one of the most popular port scanners, provides Port Scanning Techniques
 Port Scanning Techniques:
