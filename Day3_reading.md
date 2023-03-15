@@ -17,3 +17,4 @@ CIDR notation is important to help understand how to properly segment your netwo
 2. I disagree, even if you have a perfectly configured firewall a threat actor could still get in. If a threat actor gains access through some means you didnt calculate, you’d want the added difficulties that might deter the nefarious character.
 3. A screened subnet is a type of network segmentation that includes subnetworks that expose externally facing systems - specifically when the handshake takes place on our network.
 (other types of Network Segmentation: Users, Guest Network, IT Workstations, Serversby department, VoiP/Communications, Traditional Physical Security, Industrial Control systems, Customer Databases)
+4. Cameras, ID card scanners, locked doors and biometrics are a few examples of Traditional Physical Security. these should be in their own network zone due to the potential risk of a physical breach can do more harm than a digital breach.
