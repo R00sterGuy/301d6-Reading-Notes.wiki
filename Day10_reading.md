@@ -1,7 +1,7 @@
 Alexander Echols
 23 Mar 2023
 
-VPC? We can own a cloud?
+# VPC? We can own a cloud?
 
 VPCs(Virtual Private Cloud(s)) are important for us to know as they are more abundant than I realized. If we are to be effective Network Engineers then we MUST know about all types of networks, and as VPCs are used regularly in conjunction with Virtual Public Clouds ( typically, but not always) these are networks that companies use (AWS, Google Cloud Platform, Microsoft Azure, etc…).
 
