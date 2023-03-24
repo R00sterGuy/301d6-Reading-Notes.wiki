@@ -10,5 +10,6 @@ VPCs(Virtual Private Cloud(s)) are important for us to know as they are more abu
 3. Some of the trade-offs are VPCs are more scalable, can be deployed hybridly, has better performance and security.
 
 ## Things I wanna know more about
-__Cloudflare:__ software that supports VPCs by providing a single plane of control for performance, security and other services including making sure layer 3 traffic is reliable.
-__Hybrid Cloud Architecture:__
+### __Cloudflare:__ 
+software that supports VPCs by providing a single plane of control for performance, security and other services including making sure layer 3 traffic is reliable.
+### __Hybrid Cloud Architecture:__
